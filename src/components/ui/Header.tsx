@@ -1,4 +1,4 @@
-import { Button } from "../Buttons";
+import { Button } from "../common/Buttons";
 import { GitHubIcon, LinkedInIcon } from "../icons";
 
 export function Header() {

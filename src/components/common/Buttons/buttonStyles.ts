@@ -10,5 +10,5 @@ const variantStyles: Record<ButtonVariant, string> = {
 };
 
 export function buttonStyles(variant: ButtonVariant = "primary") {
-  return `rounded-md min-h-10 w-full max-w-md border-2 cursor-pointer font-medium transition-colors ${variantStyles[variant]}`;
+  return `flex flex-row items-center justify-center rounded-md min-h-10 w-full max-w-md border-2 cursor-pointer font-medium transition-colors ${variantStyles[variant]}`;
 }
