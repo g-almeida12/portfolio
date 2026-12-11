@@ -1,2 +1,3 @@
 export { SiGithub as GitHubIcon } from "react-icons/si";
 export { IoLogoLinkedin as LinkedInIcon } from "react-icons/io5";
+export { ChevronRight as ChevronRightIcon } from 'lucide-react';

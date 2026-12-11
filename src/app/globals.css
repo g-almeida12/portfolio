@@ -2,10 +2,24 @@
 
 @theme inline {
   --color-bg: #1A1917;
+  --color-bg-hover: #1A1917;
+  --color-bg-active: #1A1917;
+
   --color-surface: #33332D;
+  --color-surface-hover: #33332D;
+  --color-surface-active: #33332D;
+
   --color-text: #DFDECC;
+  --color-text-hover: #DFDECC;
+  --color-text-active: #DFDECC;
+
   --color-text-muted: #A6A592;
+  --color-text-muted-hover: #A6A592;
+  --color-text-muted-active: #A6A592;
+  
   --color-border: #66665A;
+  --color-border-hover: #66665A;
+  --color-border-active: #66665A;
 
   --font-poppins: "Poppins", sans-serif;
 }

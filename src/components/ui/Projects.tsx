@@ -1,0 +1,40 @@
+import { ProjectCard, ProjectCardProps } from "../common/ProjectCard";
+import squelchShowcase from "@/assets/images/squelch-showcase.png";
+import typehireShowcase from "@/assets/images/typehire-showcase.png";
+
+const PROJECT_INFO_PROPS: ProjectCardProps[] = [
+  {
+    title: "TypeHire",
+    description:
+      "Portal de vagas que conecta profissionais de tecnologia a empresas. Tem perfis, busca com filtros e acompanhamento do status das candidaturas.",
+    imgSrc: typehireShowcase,
+    imgAlt: "TypeHire",
+    tools: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Better Auth"],
+    githubUrl: "https://github.com/g-almeida12/typehire",
+    projectUrl: "https://typehire.vercel.app",
+  },
+  {
+    title: "Squelch",
+    description:
+      "Plataforma para aprender SQL na prática, com um editor de consultas e feedback imediato, resolvendo desafios e mistérios narrativos que você através da análise de dados.",
+    imgSrc: squelchShowcase,
+    imgAlt: "Squelch",
+    tools: ["TypeScript", "PostgreSQL", "SQLite", "React", "Node.js"],
+    githubUrl: "https://github.com/g-almeida12/squelch",
+    projectUrl: "https://squelch-sql.vercel.app",
+  },
+];
+
+export function Projects() {
+  return (
+    <div>
+      <h2 className="text-xl font-medium mb-4">Projetos</h2>
+
+      <ul className="flex flex-col gap-4">
+        {PROJECT_INFO_PROPS.map((p) => (
+          <ProjectCard {...p} key={p.projectUrl} />
+        ))}
+      </ul>
+    </div>
+  );
+}
