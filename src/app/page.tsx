@@ -2,6 +2,7 @@ import { Header } from "@/components/ui/Header";
 import { Navbar } from "@/components/ui/Navbar";
 import { AboutMe } from "@/components/ui/AboutMe";
 import { Projects } from "@/components/ui/Projects";
+import { Contact } from "@/components/ui/Contact";
 
 export default function LandingPage() {
   return (
@@ -10,9 +11,11 @@ export default function LandingPage() {
       <main className="px-4">
         <div className="mt-10">
           <Header />
-          <div className="mt-50 space-y-10">
+
+          <div className="mt-50 space-y-25">
             <AboutMe />
             <Projects />
+            <Contact />
           </div>
         </div>
       </main>

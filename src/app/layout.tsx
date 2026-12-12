@@ -10,8 +10,8 @@ const poppins = Poppins({
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="pt-BR" className={`${poppins.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col bg-bg text-text" cz-shortcut-listen="true">
+    <html lang="pt-BR" className={`${poppins.variable} h-full antialiased overflow-x-hidden`}>
+      <body className="min-h-full flex flex-col overflow-x-hidden bg-bg text-text" cz-shortcut-listen="true">
         {children}
       </body>
     </html>
