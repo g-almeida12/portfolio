@@ -37,7 +37,7 @@ export function ProjectCard({
       <h3 className="mt-4 font-sans text-2xl font-semibold tracking-wide [font-variant-caps:small-caps]">
         {title}
       </h3>
-      <p className="mt-1 text-text-muted">{description}</p>
+      <p className="mt-1 text-text-muted md:h-35">{description}</p>
 
       <ul className="mt-8 flex flex-wrap gap-1.5 select-none">
         {tools.map((tool) => (
