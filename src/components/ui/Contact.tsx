@@ -1,19 +1,8 @@
-"use client";
-
-import { useState } from "react";
 import { SocialMedias } from "../common/SocialMedias";
-import { CopyCheckIcon, CopyIcon } from "@/components/icons";
+import { CopyButton } from "../common/CopyButton";
 
 export function Contact() {
   const email = "gabrielalmeida7258@gmail.com";
-  const [isCopied, setIsCopied] = useState(false);
-
-  async function copyEmail() {
-    await navigator.clipboard.writeText(email);
-    setIsCopied(true);
-
-    window.setTimeout(() => setIsCopied(false), 2000);
-  }
 
   return (
     <div>
@@ -34,26 +23,11 @@ export function Contact() {
           {email}
         </a>
         <div className="shrink">
-          <button
-            onClick={copyEmail}
-            aria-label="Copiar e-mail"
-            className="rounded-md border border-border/50y px-2 py-1 text-xs cursor-pointer text-text-muted transition-colors hover:text-text disabled:cursor-default"
-            disabled={isCopied}
-          >
-            {isCopied ? (
-              <span className="flex flex-row gap-2 items-center">
-                Copiado <CopyCheckIcon size={16} aria-hidden />
-              </span>
-            ) : (
-              <span className="flex flex-row gap-2 items-center">
-                Copiar <CopyIcon size={16} aria-hidden />
-              </span>
-            )}
-          </button>
+          <CopyButton textToCopy={email} />
         </div>
       </div>
 
-      <div className="min-w-0 w-fit mt-8">
+      <div className="min-w-0 w-fit mt-6">
         <SocialMedias />
       </div>
     </div>
