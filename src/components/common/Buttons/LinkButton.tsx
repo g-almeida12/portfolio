@@ -1,3 +1,5 @@
+"use client";
+
 import { AnchorHTMLAttributes } from "react";
 import { buttonStyles, ButtonVariant } from "./buttonStyles";
 

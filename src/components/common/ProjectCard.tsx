@@ -50,7 +50,7 @@ export function ProjectCard({
         ))}
       </ul>
 
-      <div className="flex items-center gap-5 mt-4">
+      <div className="flex items-center gap-6 mt-4">
         <LinkButton href={projectUrl} target="_blank" rel="noopener noreferrer">
           Ver projeto
         </LinkButton>
@@ -58,10 +58,16 @@ export function ProjectCard({
           href={githubUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex flex-row items-center justify-center gap-2 p-1 min-h-10 shrink-0 text-sm text-text-muted underline-offset-4 transition-colors hover:text-text hover:underline"
+          className="group flex flex-row items-center justify-center gap-1/2 p-1 min-h-10 shrink-0 text-sm text-text-muted transition-colors hover:text-text"
         >
-          <span className="flex items-center justify-center">GitHub</span>
-          <ChevronRightIcon size={24} aria-hidden />
+          <span className="relative pb-0.5 after:absolute after:w-full after:h-px after:bottom-0 after:left-1/2 after:-translate-x-1/2 after:origin-center after:scale-x-0 after:bg-current after:transition-transform after:duration-300 group-hover:after:scale-x-100">
+            GitHub
+          </span>
+          <ChevronRightIcon
+            className="transition-transform translate-x-0 group-hover:translate-x-1"
+            size={24}
+            aria-hidden
+          />
         </a>
       </div>
     </article>

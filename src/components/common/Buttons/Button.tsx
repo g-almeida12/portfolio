@@ -1,3 +1,5 @@
+"use client";
+
 import { ButtonHTMLAttributes } from "react";
 import { buttonStyles, ButtonVariant } from "./buttonStyles";
 
