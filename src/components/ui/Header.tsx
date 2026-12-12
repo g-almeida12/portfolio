@@ -13,8 +13,7 @@ export function Header() {
           Gabriel Almeida
         </h1>
         <p className="mt-4 text-sm text-text-muted">
-          Web developer. Construo sites e aplicações web simples, rápidos e bem
-          feitos.
+          Web developer que constrói sites e aplicações web simples, rápidos e completas.
         </p>
 
         <div className="mt-12">
