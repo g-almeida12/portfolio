@@ -19,7 +19,7 @@ export function Contact() {
         <div className="flex flex-row flex-wrap gap-x-4 gap-y-2">
           <a
             href={`mailto:${email}`}
-            className="text-base ssx:text-lg relative pb-0.5 after:absolute after:bottom-0 after:h-px after:w-full after:left-1/2 after:-translate-x-1/2 after:scale-x-0 after:bg-current after:transition-transform after:duration-300 after:origin-center hover:after:scale-x-100"
+            className="text-base ssx:text-lg relative pb-0.5 after:absolute after:bottom-0 after:h-px after:w-full after:left-1/2 after:-translate-x-1/2 after:scale-x-0 after:bg-currmax-w-5xlent after:transition-transform after:duration-300 after:origin-center hover:after:scale-x-100"
           >
             {email}
           </a>
@@ -33,7 +33,7 @@ export function Contact() {
         </div>
       </div>
 
-      <div className="md:order-1"></div>
+      <div className="md:order-1" />
     </div>
   );
 }

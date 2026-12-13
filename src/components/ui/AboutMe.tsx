@@ -23,7 +23,7 @@ export function AboutMe() {
 
       <div
         aria-hidden
-        className="mx-auto mt-10 aspect-square w-full max-w-sm md:order-1 md:mx-0 md:mt-0 
+        className="hidden mx-auto mt-10 aspect-square w-full max-w-sm md:block md:order-1 md:mx-0 md:mt-0 
     mask-[radial-gradient(circle_closest-side,black_90%,transparent_100%)]
     [-webkit-mask-image:radial-gradient(circle_closest-side,black_80%,transparent_100%)]"
       >

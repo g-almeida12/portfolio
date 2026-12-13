@@ -13,7 +13,7 @@ export default function LandingPage() {
         <div className="mt-10">
           <Header />
 
-          <div className="mt-50 space-y-25">
+          <div className="mt-50 space-y-25 md:space-y-40">
             <AboutMe />
             <Projects />
             <Contact />
