@@ -1,6 +1,6 @@
 export function AboutMe() {
   return (
-    <div className="grid md:grid-cols-2 md:grid-re md:gap-8">
+    <div className="grid md:grid-cols-2 md:gap-8">
       <div className="md:order-2">
         <h2 className="mb-4 text-xl font-medium">Sobre mim</h2>
         <div className="space-y-4">

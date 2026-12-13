@@ -1,31 +1,19 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-bg: #1A1917;
-  --color-bg-hover: #1A1917;
-  --color-bg-active: #1A1917;
-
-  --color-surface: #33332D;
-  --color-surface-hover: #33332D;
-  --color-surface-active: #33332D;
-
-  --color-text: #DFDECC;
-  --color-text-hover: #DFDECC;
-  --color-text-active: #DFDECC;
-
-  --color-text-muted: #A6A592;
-  --color-text-muted-hover: #A6A592;
-  --color-text-muted-active: #A6A592;
-
-  --color-border: #66665A;
-  --color-border-hover: #66665A;
-  --color-border-active: #66665A;
+  --color-bg: #010112;
+  --color-surface: #212B3F;
+  --color-border: #62629A;
+  --color-text: #E6E6F2;
+  --color-text-muted: #9A9AB8;
 
   --font-poppins: "Poppins", sans-serif;
 
   --animate-orbit: orbit 30s linear infinite;
   --animate-orbit-reverse: orbit-reverse 45s linear infinite;
   --animate-orbit-slow: orbit 90s linear infinite;
+
+  --breakpoint-ssx: 22.5rem;
 
   @keyframes orbit {
     to {

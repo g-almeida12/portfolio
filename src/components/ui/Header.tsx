@@ -28,11 +28,9 @@ export function Header() {
       </div>
 
       <div
-        className="relative hidden w-full md:flex md:items-center md:justify-center"
+        className="relative hidden w-full md:flex md:items-center md:justify-end"
         aria-hidden
       >
-        <div className="absolute inset-0 bg-[radial-gradient(circle,var(--color-surface)_1px,transparent_1px)] bg-size-[24px_24px] mask-[radial-gradient(ellipse_at_center,black_30%,transparent_80%)]" />
-
         <Image
           width="886"
           height="876"

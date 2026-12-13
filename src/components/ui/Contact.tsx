@@ -5,8 +5,8 @@ export function Contact() {
   const email = "gabrielalmeida7258@gmail.com";
 
   return (
-    <div className="grid md:grid-cols-2 md:grid-re md:gap-8">
-      <div className="md:order-2">
+    <div className="grid overflow-x-hidden md:grid-cols-2 md:gap-8">
+      <div className="md:order-2 w-full">
         <h2 className="text-2xl font-medium">
           Aberto a novos projetos e oportunidades
         </h2>
@@ -19,7 +19,7 @@ export function Contact() {
         <div className="flex flex-row flex-wrap gap-x-4 gap-y-2">
           <a
             href={`mailto:${email}`}
-            className="text-xl relative pb-0.5 after:absolute after:bottom-0 after:h-px after:w-full after:left-1/2 after:-translate-x-1/2 after:scale-x-0 after:bg-current after:transition-transform after:duration-300 after:origin-center hover:after:scale-x-100"
+            className="text-base ssx:text-lg relative pb-0.5 after:absolute after:bottom-0 after:h-px after:w-full after:left-1/2 after:-translate-x-1/2 after:scale-x-0 after:bg-current after:transition-transform after:duration-300 after:origin-center hover:after:scale-x-100"
           >
             {email}
           </a>
