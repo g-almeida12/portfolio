@@ -27,14 +27,14 @@ const PROJECT_INFO_PROPS: ProjectCardProps[] = [
 
 export function Projects() {
   return (
-    <div>
-      <h2 className="text-xl font-medium mb-4">Projetos</h2>
+    <section id="projects">
+      <h2 className="text-xl font-medium mb-4">Meus projetos</h2>
 
       <ul className="grid max-w-sm gap-4 sm:max-w-none sm:grid-cols-2 md:max-w-3xl lg:max-w-none lg:grid-cols-3">
         {PROJECT_INFO_PROPS.map((p) => (
           <ProjectCard {...p} key={p.projectUrl} />
         ))}
       </ul>
-    </div>
+    </section>
   );
 }

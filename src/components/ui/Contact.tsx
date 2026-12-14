@@ -6,7 +6,10 @@ export function Contact() {
   const email = "gabrielalmeida7258@gmail.com";
 
   return (
-    <div className="grid overflow-x-hidden md:grid-cols-2 md:gap-x-8 md:items-center">
+    <section
+      className="grid overflow-x-hidden md:grid-cols-2 md:gap-x-8 md:items-center"
+      id="contact"
+    >
       <div className="w-full h-fit md:order-2">
         <h2 className="text-2xl font-medium">
           Aberto a novos projetos e oportunidades
@@ -24,7 +27,7 @@ export function Contact() {
           >
             {email}
           </a>
-          
+
           <div className="shrink">
             <CopyButton textToCopy={email} />
           </div>
@@ -38,6 +41,6 @@ export function Contact() {
       <div className="relative hidden md:order-1 md:block">
         <ContactIllustration className="h-full max-w-90" />
       </div>
-    </div>
+    </section>
   );
 }

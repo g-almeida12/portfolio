@@ -2,7 +2,7 @@ import { AboutMeIllustration } from "../illustrations/AboutMeIllustration";
 
 export function AboutMe() {
   return (
-    <div className="grid md:grid-cols-2 md:gap-x-8 md:items-start">
+    <section className="grid md:grid-cols-2 md:gap-x-8 md:items-start" id="about-me">
       <div className="md:order-2">
         <h2 className="mb-4 text-xl font-medium">Sobre mim</h2>
         <div className="space-y-4">
@@ -29,6 +29,6 @@ export function AboutMe() {
       >
         <AboutMeIllustration className="h-full w-full max-w-110" />
       </div>
-    </div>
+    </section>
   );
 }
