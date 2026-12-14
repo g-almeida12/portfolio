@@ -2,7 +2,7 @@
 
 @theme inline {
   --color-bg: #010112;
-  --color-surface: #212B3F;
+  --color-surface: #121825;
   --color-border: #62629A;
   --color-text: #E6E6F2;
   --color-text-muted: #9A9AB8;
@@ -25,6 +25,12 @@
     to {
       transform: rotate(-360deg);
     }
+  }
+}
+
+@media screen and (min-width: 768px) {
+  html {
+    font-size: 18px;
   }
 }
 

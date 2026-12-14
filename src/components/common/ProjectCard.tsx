@@ -22,7 +22,7 @@ export function ProjectCard({
   githubUrl,
 }: ProjectCardProps) {
   return (
-    <article className="flex h-full flex-col rounded-lg border border-border/50 bg-surface p-2">
+    <article className="flex h-full flex-col rounded-lg border border-border/20 bg-surface p-2">
       <div className="overflow-hidden rounded-md ring-1 ring-white/10">
         <Image
           src={imgSrc}
