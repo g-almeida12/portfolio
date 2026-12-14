@@ -26,11 +26,11 @@ export function CopyButton({ textToCopy }: CopyButtonProps) {
     >
       {isCopied ? (
         <span className="flex flex-row gap-2 items-center">
-          Copiado <CopyCheckIcon size={16} aria-hidden />
+          <CopyCheckIcon size={16} aria-hidden /> Copiado
         </span>
       ) : (
         <span className="flex flex-row gap-2 items-center">
-          Copiar <CopyIcon size={16} aria-hidden />
+          <CopyIcon size={16} aria-hidden /> Copiar
         </span>
       )}
     </button>

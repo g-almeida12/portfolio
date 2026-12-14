@@ -12,6 +12,7 @@
   --animate-orbit: orbit 30s linear infinite;
   --animate-orbit-reverse: orbit-reverse 45s linear infinite;
   --animate-orbit-slow: orbit 90s linear infinite;
+  --animate-typing: typing 1.2s ease-in-out infinite;
 
   --breakpoint-ssx: 22.5rem;
 
@@ -24,6 +25,21 @@
   @keyframes orbit-reverse {
     to {
       transform: rotate(-360deg);
+    }
+  }
+
+  @keyframes typing {
+
+    0%,
+    60%,
+    100% {
+      transform: translateY(0);
+      opacity: 0.4;
+    }
+
+    30% {
+      transform: translateY(-8px);
+      opacity: 1;
     }
   }
 }

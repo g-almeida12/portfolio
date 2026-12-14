@@ -1,14 +1,13 @@
-import Image from "next/image";
 import { Button } from "../common/Buttons";
 import { SocialMedias } from "../common/SocialMedias";
-import HeaderIllustration from "@/assets/images/header-illustration.svg";
+import { HeaderIllustration } from "../illustrations/HeaderIllustration";
 
 export function Header() {
   return (
-    <div className="relative grid md:grid-cols-[340px_1fr] md:gap-8 md:items-center lg:grid-cols-[400px_1fr]">
+    <div className="relative grid md:grid-cols-[340px_1fr] md:gap-x-8 md:items-center lg:grid-cols-[400px_1fr]">
       <div className="absolute inset-0 bg-[radial-gradient(circle,var(--color-surface)_1px,transparent_1px)] bg-size-[24px_24px] mask-[radial-gradient(ellipse_at_center,black_30%,transparent_80%)] md:hidden" />
 
-      <div className="relative">
+      <div className="relative max-w-sm">
         <h1 className="text-2xl font-semibold">
           <span className="block text-xl text-text-muted font-medium">
             Olá, eu sou
@@ -31,13 +30,7 @@ export function Header() {
         className="relative hidden w-full md:flex md:items-center md:justify-end"
         aria-hidden
       >
-        <Image
-          width="886"
-          height="876"
-          src={HeaderIllustration}
-          alt="Space"
-          className="relative w-full max-w-110"
-        />
+        <HeaderIllustration className="relative w-full max-w-110" />
       </div>
     </div>
   );
