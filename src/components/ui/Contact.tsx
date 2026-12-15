@@ -1,6 +1,7 @@
 import { SocialMedias } from "../common/SocialMedias";
 import { CopyButton } from "../common/CopyButton";
 import { ContactIllustration } from "../illustrations/ContactIllustration";
+import { APP_SECTIONS } from "@/utils/constants";
 
 export function Contact() {
   const email = "gabrielalmeida7258@gmail.com";
@@ -8,7 +9,7 @@ export function Contact() {
   return (
     <section
       className="grid overflow-x-hidden md:grid-cols-2 md:gap-x-8 md:items-center"
-      id="contact"
+      id={APP_SECTIONS.CONTACT}
     >
       <div className="w-full h-fit md:order-2">
         <h2 className="text-2xl font-medium">

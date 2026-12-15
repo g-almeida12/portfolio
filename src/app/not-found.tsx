@@ -11,14 +11,16 @@ export default function NotFound() {
             Ops, essa página se perdeu no caminho.
           </h1>
           <p className="mt-6 text-text-muted">
-            Esse endereço não existe por aqui. Meu site é bem minimalista:
-            por enquanto, só tem a página inicial.
+            Esse endereço não existe por aqui. Meu site é bem minimalista: por
+            enquanto, só tem a página inicial.
           </p>
 
           <hr className="mt-4 mb-12" />
 
           <div className="flex items-center justify-center">
-            <LinkButton variant="border">Voltar para o início</LinkButton>
+            <LinkButton variant="border" href="/">
+              Voltar para o início
+            </LinkButton>
           </div>
         </div>
 

@@ -1,10 +1,11 @@
-import { Button } from "../common/Buttons";
+import { APP_SECTIONS } from "@/utils/constants";
+import { LinkButton } from "../common/Buttons";
 import { SocialMedias } from "../common/SocialMedias";
 import { HeaderIllustration } from "../illustrations/HeaderIllustration";
 
 export function Header() {
   return (
-    <div className="relative grid md:grid-cols-[340px_1fr] md:gap-x-8 md:items-center lg:grid-cols-[400px_1fr]">
+    <section className="relative grid md:grid-cols-[340px_1fr] md:gap-x-8 md:items-center lg:grid-cols-[400px_1fr]" id={APP_SECTIONS.HEADER}>
       <div className="absolute inset-0 bg-[radial-gradient(circle,var(--color-surface)_1px,transparent_1px)] bg-size-[24px_24px] mask-[radial-gradient(ellipse_at_center,black_30%,transparent_80%)] md:hidden" />
 
       <div className="relative max-w-sm">
@@ -20,7 +21,9 @@ export function Header() {
         </p>
 
         <div className="mt-12">
-          <Button variant="border">Entre em contato</Button>
+          <LinkButton href="/#contact" variant="border">
+            Entre em contato
+          </LinkButton>
         </div>
 
         <SocialMedias />
@@ -32,6 +35,6 @@ export function Header() {
       >
         <HeaderIllustration className="relative w-full max-w-110" />
       </div>
-    </div>
+    </section>
   );
 }

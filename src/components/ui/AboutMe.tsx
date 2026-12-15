@@ -1,8 +1,12 @@
+import { APP_SECTIONS } from "@/utils/constants";
 import { AboutMeIllustration } from "../illustrations/AboutMeIllustration";
 
 export function AboutMe() {
   return (
-    <section className="grid md:grid-cols-2 md:gap-x-8 md:items-start" id="about-me">
+    <section
+      className="grid md:grid-cols-2 md:gap-x-8 md:items-start"
+      id={APP_SECTIONS.ABOUT_ME}
+    >
       <div className="md:order-2">
         <h2 className="mb-4 text-xl font-medium">Sobre mim</h2>
         <div className="space-y-4">

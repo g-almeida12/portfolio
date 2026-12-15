@@ -2,11 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { ChevronRightIcon, CloseIcon, MenuIcon } from "@/components/icons";
+import { APP_SECTIONS } from "@/utils/constants";
 
-const LINKS = {
-  "about-me": "Sobre mim",
-  projects: "Meus projetos",
-  contact: "Contato",
+const LINKS: Record<keyof typeof APP_SECTIONS, string> = {
+  HEADER: "PLACEHOLDER",
+  ABOUT_ME: "Sobre mim",
+  PROJECTS: "Meus projetos",
+  CONTACT: "Contato",
 } as const;
 
 export function Navbar() {
@@ -62,25 +64,29 @@ export function Navbar() {
           <CloseIcon size={24} aria-hidden />
         </button>
 
-        {Object.entries(LINKS).map(([anchor, label]) => (
-          <li
-            onClick={() => setIsOpen(false)}
-            key={anchor}
-            className="group block p-2 transition-colors rounded-sm text-text-muted hover:bg-border/30 hover:text-text md:p-1 md:px-2"
-          >
-            <a
-              href={`#${anchor}`}
-              className="flex flex-row items-center gap-2 w-full h-full text-xl font-medium tracking-wide md:text-[16px]"
+        {Object.entries(LINKS).map(([anchor, label]) => {
+          if (anchor === "HEADER") return null;
+
+          return (
+            <li
+              onClick={() => setIsOpen(false)}
+              key={anchor}
+              className="group block p-2 transition-colors rounded-sm text-text-muted hover:bg-border/30 hover:text-text md:p-1 md:px-2"
             >
-              <span>{label}</span>
-              <ChevronRightIcon
-                className="transition-transform translate-x-0 group-hover:translate-x-1 md:hidden"
-                size={24}
-                aria-hidden
-              />
-            </a>
-          </li>
-        ))}
+              <a
+                href={`#${APP_SECTIONS[anchor as keyof typeof APP_SECTIONS]}`}
+                className="flex flex-row items-center gap-2 w-full h-full text-xl font-medium tracking-wide md:text-[16px]"
+              >
+                <span>{label}</span>
+                <ChevronRightIcon
+                  className="transition-transform translate-x-0 group-hover:translate-x-1 md:hidden"
+                  size={24}
+                  aria-hidden
+                />
+              </a>
+            </li>
+          );
+        })}
       </ul>
     </nav>
   );
