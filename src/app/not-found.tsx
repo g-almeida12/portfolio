@@ -11,7 +11,7 @@ export default function NotFound() {
             Ops, essa página se perdeu no caminho.
           </h1>
           <p className="mt-6 text-text-muted">
-            Esse endereço não existe por aqui. Nosso site é bem minimalista:
+            Esse endereço não existe por aqui. Meu site é bem minimalista:
             por enquanto, só tem a página inicial.
           </p>
 
