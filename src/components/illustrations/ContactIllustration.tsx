@@ -58,11 +58,11 @@ export function ContactIllustration({ className }: { className?: string }) {
         cx="320"
         cy="100"
         r="12"
-        className="fill-none stroke-[#c01616] stroke-2"
+        className="fill-none stroke-red-accent stroke-2"
       />
-      <circle cx="355" cy="150" r="4" className="fill-[#f37e1e]" />
-      <circle cx="70" cy="270" r="6" className="fill-[#ffa631]" />
-      <circle cx="105" cy="322" r="3" className="fill-[#c01616]" />
+      <circle cx="355" cy="150" r="4" className="fill-orange-accent" />
+      <circle cx="70" cy="270" r="6" className="fill-yellow-accent" />
+      <circle cx="105" cy="322" r="3" className="fill-red-accent" />
     </svg>
   );
 }

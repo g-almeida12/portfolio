@@ -1,4 +1,4 @@
-export function HeaderIllustration({className}: {className?: string}) {
+export function HeaderIllustration({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 400 400" className={className}>
       <defs>
@@ -59,7 +59,7 @@ export function HeaderIllustration({className}: {className?: string}) {
           strokeDasharray="4 8"
           className="fill-none stroke-text-muted/60 stroke-1"
         />
-        <circle cx="200" cy="20" r="5" className="fill-[#f37e1e]" />
+        <circle cx="200" cy="20" r="5" className="fill-orange-accent" />
       </g>
 
       {/* Back half: full rings and moons, hidden by the planet */}
@@ -77,14 +77,14 @@ export function HeaderIllustration({className}: {className?: string}) {
 
         <g className="motion-reduce:hidden">
           {/* Outer ring moon */}
-          <circle r="7" className="fill-[#ffa631]">
+          <circle r="7" className="fill-yellow-accent">
             <animateMotion dur="10s" repeatCount="indefinite">
               <mpath href="#hero-ring" />
             </animateMotion>
           </circle>
 
           {/* Inner ring moon, opposite direction */}
-          <circle r="4" className="fill-[#c01616]">
+          <circle r="4" className="fill-red-accent">
             <animateMotion dur="7s" repeatCount="indefinite">
               <mpath href="#hero-ring-inner" />
             </animateMotion>
@@ -130,13 +130,13 @@ export function HeaderIllustration({className}: {className?: string}) {
         />
 
         <g clipPath="url(#hero-front)" className="motion-reduce:hidden">
-          <circle r="7" className="fill-[#ffa631]">
+          <circle r="7" className="fill-yellow-accent">
             <animateMotion dur="10s" repeatCount="indefinite">
               <mpath href="#hero-ring" />
             </animateMotion>
           </circle>
 
-          <circle r="4" className="fill-[#c01616]">
+          <circle r="4" className="fill-red-accent">
             <animateMotion dur="7s" repeatCount="indefinite">
               <mpath href="#hero-ring-inner" />
             </animateMotion>
@@ -148,13 +148,13 @@ export function HeaderIllustration({className}: {className?: string}) {
           cx="360"
           cy="200"
           r="7"
-          className="fill-[#ffa631] motion-safe:hidden"
+          className="fill-yellow-accent motion-safe:hidden"
         />
         <circle
           cx="75"
           cy="200"
           r="4"
-          className="fill-[#c01616] motion-safe:hidden"
+          className="fill-red-accent motion-safe:hidden"
         />
       </g>
     </svg>

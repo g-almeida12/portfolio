@@ -6,6 +6,10 @@
   --color-border: #62629A;
   --color-text: #E6E6F2;
   --color-text-muted: #9A9AB8;
+  --color-red-accent: #C01616;
+  --color-orange-accent: #F37E1E;
+  --color-yellow-accent: #FFA631;
+  --color-green-accent: #05DF72;
 
   --font-poppins: "Poppins", sans-serif;
 
@@ -13,6 +17,9 @@
   --animate-orbit-reverse: orbit-reverse 45s linear infinite;
   --animate-orbit-slow: orbit 90s linear infinite;
   --animate-typing: typing 1.2s ease-in-out infinite;
+  --animate-draw-line: draw-line 4s ease-in-out infinite;
+  --animate-pop-x: pop-x 4s ease-in-out infinite;
+  --animate-alert-ring: alert-ring 1.4s ease-out infinite;
 
   --breakpoint-ssx: 22.5rem;
 
@@ -40,6 +47,61 @@
     30% {
       transform: translateY(-8px);
       opacity: 1;
+    }
+  }
+
+  @keyframes draw-line {
+    0% {
+      stroke-dashoffset: 100;
+      opacity: 1;
+    }
+
+    35%,
+    85% {
+      stroke-dashoffset: 0;
+      opacity: 1;
+    }
+
+    100% {
+      stroke-dashoffset: 0;
+      opacity: 0;
+    }
+  }
+
+  @keyframes pop-x {
+
+    0%,
+    35% {
+      opacity: 0;
+      transform: scale(0.5);
+    }
+
+    42% {
+      opacity: 1;
+      transform: scale(1.15);
+    }
+
+    48%,
+    85% {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    100% {
+      opacity: 0;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes alert-ring {
+    from {
+      transform: scale(1);
+      opacity: 0.7;
+    }
+
+    to {
+      transform: scale(2.2);
+      opacity: 0;
     }
   }
 }

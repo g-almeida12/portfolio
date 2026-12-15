@@ -2,13 +2,13 @@ export function AboutMeIllustration({ className }: { className?: string }) {
   return (
     <svg viewBox="0 0 400 400" className={className} aria-hidden>
       {/* Diagonal accents */}
-      <g className="fill-none stroke-[#f37e1e]" strokeLinecap="round">
+      <g className="fill-none stroke-orange-accent" strokeLinecap="round">
         <path d="M250 72L282 40" strokeWidth={7} />
       </g>
-      <g className="fill-none stroke-[#ffa631]" strokeLinecap="round">
+      <g className="fill-none stroke-yellow-accent" strokeLinecap="round">
         <path d="M118 68L142 44" strokeWidth={5} />
       </g>
-      <g className="fill-none stroke-[#c01616]" strokeLinecap="round">
+      <g className="fill-none stroke-red-accent" strokeLinecap="round">
         <path d="M38 196L58 176" strokeWidth={6} />
       </g>
 
@@ -22,9 +22,9 @@ export function AboutMeIllustration({ className }: { className?: string }) {
         className="fill-surface stroke-border stroke-1"
       />
       <path d="M68 112H332" className="stroke-border stroke-1" />
-      <circle cx="88" cy="98" r="3.5" className="fill-[#c01616]" />
-      <circle cx="102" cy="98" r="3.5" className="fill-[#f37e1e]" />
-      <circle cx="116" cy="98" r="3.5" className="fill-[#ffa631]" />
+      <circle cx="88" cy="98" r="3.5" className="fill-red-accent" />
+      <circle cx="102" cy="98" r="3.5" className="fill-orange-accent" />
+      <circle cx="116" cy="98" r="3.5" className="fill-yellow-accent" />
 
       {/* Highlighted active line in editor */}
       <rect
@@ -38,14 +38,14 @@ export function AboutMeIllustration({ className }: { className?: string }) {
 
       {/* Code lines */}
       <g className="fill-none stroke-4" strokeLinecap="round">
-        <path d="M88 134H118" className="stroke-[#f37e1e]" />
+        <path d="M88 134H118" className="stroke-orange-accent" />
         <path d="M128 134H204" className="stroke-text-muted/50" />
 
-        <path d="M104 154H134" className="stroke-[#ffa631]" />
+        <path d="M104 154H134" className="stroke-yellow-accent" />
         <path d="M144 154H236" className="stroke-text-muted/50" />
 
         <path d="M104 174H174" className="stroke-text-muted/50" />
-        <path d="M184 174H214" className="stroke-[#c01616]" />
+        <path d="M184 174H214" className="stroke-red-accent" />
 
         <path d="M104 195H130" className="stroke-text-muted/50" />
       </g>
@@ -70,9 +70,9 @@ export function AboutMeIllustration({ className }: { className?: string }) {
       </line>
 
       {/* Palette swatches inside editor */}
-      <circle cx="298" cy="142" r="7" className="fill-[#ffa631]" />
-      <circle cx="298" cy="168" r="7" className="fill-[#f37e1e]" />
-      <circle cx="298" cy="194" r="7" className="fill-[#c01616]" />
+      <circle cx="298" cy="142" r="7" className="fill-yellow-accent" />
+      <circle cx="298" cy="168" r="7" className="fill-orange-accent" />
+      <circle cx="298" cy="194" r="7" className="fill-red-accent" />
 
       {/* Connectors to lower card */}
       <path
@@ -126,9 +126,9 @@ export function AboutMeIllustration({ className }: { className?: string }) {
         width="52"
         height="34"
         rx="6"
-        className="fill-surface stroke-[#f37e1e]/70 stroke-1"
+        className="fill-surface stroke-orange-accent/70 stroke-1"
       />
-      <circle cx="200" cy="307" r="5.5" className="fill-[#ffa631]">
+      <circle cx="200" cy="307" r="5.5" className="fill-yellow-accent">
         <animate
           attributeName="r"
           values="5;6.5;5"
@@ -140,7 +140,7 @@ export function AboutMeIllustration({ className }: { className?: string }) {
         x="200"
         y="345"
         textAnchor="middle"
-        className="fill-[#f37e1e] text-[10px] font-medium tracking-wide"
+        className="fill-orange-accent text-[10px] font-medium tracking-wide"
       >
         Core
       </text>
