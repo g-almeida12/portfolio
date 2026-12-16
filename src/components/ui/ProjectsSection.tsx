@@ -26,7 +26,7 @@ const PROJECT_INFO_PROPS: ProjectCardProps[] = [
   },
 ] as const;
 
-export function Projects() {
+export function ProjectsSection() {
   return (
     <section id={APP_SECTIONS.PROJECTS}>
       <h2 className="text-xl font-medium mb-4">Meus projetos</h2>

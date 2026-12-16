@@ -3,7 +3,7 @@ import { CopyButton } from "../common/CopyButton";
 import { ContactIllustration } from "../illustrations/ContactIllustration";
 import { APP_SECTIONS } from "@/utils/constants";
 
-export function Contact() {
+export function ContactSection() {
   const email = "gabrielalmeida7258@gmail.com";
 
   return (

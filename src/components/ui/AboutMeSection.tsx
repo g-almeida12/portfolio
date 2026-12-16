@@ -1,7 +1,7 @@
 import { APP_SECTIONS } from "@/utils/constants";
 import { AboutMeIllustration } from "../illustrations/AboutMeIllustration";
 
-export function AboutMe() {
+export function AboutMeSection() {
   return (
     <section
       className="grid md:grid-cols-2 md:gap-x-8 md:items-start"
