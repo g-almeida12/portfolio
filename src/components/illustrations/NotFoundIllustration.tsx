@@ -1,6 +1,6 @@
 export function NotFoundIllustration({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 400 400" className={className} aria-hidden>
+    <svg viewBox="0 0 400 400" className={`select-none ${className}`} aria-hidden>
       {/* Background strokes: parallel diagonals in three sizes */}
       <g
         className="fill-none stroke-border/10 motion-safe:animate-pulse"

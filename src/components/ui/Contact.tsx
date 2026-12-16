@@ -39,7 +39,7 @@ export function Contact() {
         </div>
       </div>
 
-      <div className="relative hidden md:order-1 md:block">
+      <div className="relative hidden [content-visibility:auto] md:order-1 md:block">
         <ContactIllustration className="h-full max-w-90" />
       </div>
     </section>

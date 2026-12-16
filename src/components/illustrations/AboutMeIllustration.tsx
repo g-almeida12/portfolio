@@ -1,6 +1,6 @@
 export function AboutMeIllustration({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 400 400" className={className} aria-hidden>
+    <svg viewBox="0 0 400 400" className={`select-none ${className}`} aria-hidden>
       {/* Diagonal accents */}
       <g className="fill-none stroke-orange-accent" strokeLinecap="round">
         <path d="M250 72L282 40" strokeWidth={7} />
@@ -57,7 +57,7 @@ export function AboutMeIllustration({ className }: { className?: string }) {
         x2="135"
         y2="202"
         strokeLinecap="round"
-        className="stroke-text stroke-2"
+        className="stroke-text-muted/50 stroke-2"
       >
         <animate
           attributeName="opacity"
@@ -128,14 +128,7 @@ export function AboutMeIllustration({ className }: { className?: string }) {
         rx="6"
         className="fill-surface stroke-orange-accent/70 stroke-1"
       />
-      <circle cx="200" cy="307" r="5.5" className="fill-yellow-accent">
-        <animate
-          attributeName="r"
-          values="5;6.5;5"
-          dur="3s"
-          repeatCount="indefinite"
-        />
-      </circle>
+      <circle cx="200" cy="307" r="5.5" className="fill-yellow-accent" />
       <text
         x="200"
         y="345"

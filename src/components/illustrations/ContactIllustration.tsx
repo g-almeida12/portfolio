@@ -1,6 +1,6 @@
 export function ContactIllustration({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 400 400" className={className} aria-hidden>
+    <svg viewBox="0 0 400 400" className={`select-none ${className}`} aria-hidden>
       {/* Dashed connectors */}
       <g
         className="fill-none stroke-text-muted/50 stroke-1"

@@ -1,6 +1,6 @@
 export function HeaderIllustration({ className }: { className?: string }) {
   return (
-    <svg viewBox="0 0 400 400" className={className}>
+    <svg viewBox="0 0 400 400" className={`select-none ${className}`}>
       <defs>
         <clipPath id="hero-planet">
           <circle cx="200" cy="200" r="70" />
