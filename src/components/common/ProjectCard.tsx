@@ -22,7 +22,7 @@ export function ProjectCard({
   githubUrl,
 }: ProjectCardProps) {
   return (
-    <article className="flex h-full flex-col rounded-lg border border-border/20 bg-surface p-2">
+    <article className="h-full flex flex-col rounded-lg  p-2 border border-border/20 bg-surface">
       <div className="overflow-hidden rounded-md ring-1 ring-white/10">
         <Image
           src={imgSrc}
@@ -39,7 +39,7 @@ export function ProjectCard({
       </h3>
       <p className="mt-1 text-text-muted md:h-35">{description}</p>
 
-      <ul className="mt-8 flex flex-wrap gap-1.5 select-none">
+      <ul className="flex flex-wrap gap-1.5 pt-8 mt-auto select-none">
         {tools.map((tool) => (
           <li
             key={tool}

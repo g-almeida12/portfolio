@@ -33,7 +33,9 @@ export function ProjectsSection() {
 
       <ul className="grid max-w-sm gap-4 sm:max-w-none sm:grid-cols-2 md:max-w-3xl lg:max-w-none lg:grid-cols-3">
         {PROJECT_INFO_PROPS.map((p) => (
-          <ProjectCard {...p} key={p.projectUrl} />
+          <li className="w-fit h-full" key={p.projectUrl}>
+            <ProjectCard {...p} />
+          </li>
         ))}
       </ul>
     </section>
