@@ -1,8 +1,5 @@
-"use client";
-
 import { AnchorHTMLAttributes } from "react";
 import { buttonStyles, ButtonVariant } from "./buttonStyles";
-import Link from "next/link";
 
 interface LinkButtonProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
   variant?: ButtonVariant;
@@ -17,8 +14,8 @@ export function LinkButton({
   ...props
 }: LinkButtonProps) {
   return (
-    <Link href={href} className={buttonStyles(variant)} {...props}>
+    <a href={href} className={buttonStyles(variant)} {...props}>
       {children}
-    </Link>
+    </a>
   );
 }
